@@ -1,0 +1,2 @@
+The machine-readable outputs of the main run are in outputs_v2.zip (downloaded by the notebook at the end of the run,
+submitted alongside this archive). Unzip it into this folder to use recompute_from_predictions.py.
